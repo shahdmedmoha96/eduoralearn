@@ -1,0 +1,919 @@
+Skip to content~تخطَّ إلى المحتوى
+Search courses…~ابحث عن كورس…
+Browse courses~تصفّح الكورسات
+Explore lessons taught by working professionals. Filter by topic, level, price or length to find the right path.~دروس يقدّمها محترفون. صفِّ حسب المجال أو المستوى أو السعر أو المدة.
+Category~المجال
+Programming~البرمجة
+Design~التصميم
+Business~إدارة الأعمال
+Marketing~التسويق
+Data Science~علم البيانات
+Language~اللغات
+Other~أخرى
+Level~المستوى
+Beginner~مبتدئ
+Intermediate~متوسط
+Advanced~متقدم
+Price~السعر
+All~الكل
+Free~مجاني
+Paid~مدفوع
+up to~حتى
+Duration~المدة
+Reset all filters~إلغاء التصفية
+Showing~عرض
+of~من
+courses~كورسات
+lessons~دروس
+enrolled~مشترك
+Sort courses~ترتيب الكورسات
+Most popular~الأكثر طلبًا
+Newest~الأحدث
+Price: Low to High~السعر: من الأقل
+Price: High to Low~السعر: من الأعلى
+View course~عرض الكورس
+UI/UX Design: From Wireframe to Prototype~تصميم واجهات وتجربة المستخدم
+React: Build a Production Web App~React: ابنِ تطبيق ويب حقيقي
+Data Analysis with Python~تحليل البيانات باستخدام Python
+Brand Strategy for Small Businesses~استراتيجية العلامة التجارية للمشاريع الصغيرة
+Professional Arabic Writing at Work~الكتابة العربية الاحترافية في العمل
+Digital Marketing and SEO~التسويق الرقمي وتحسين محركات البحث
+Learn anything. Teach anyone. A modern home for online courses.~تعلّم أي شيء وعلّم أي شخص. بيت عصري للكورسات.
+Product~المنصة
+Become an instructor~انضم كمدرّب
+My learning~تعلّمي
+Company~الشركة
+About~من نحن
+For teaching~للتدريس
+Contact~تواصل معنا
+Legal~قانوني
+Terms of Service~شروط الخدمة
+Privacy Policy~سياسة الخصوصية
+EduoraLearn. All rights reserved.~EduoraLearn. جميع الحقوق محفوظة.
+Created by~تطوير
+Home~الرئيسية
+Courses~الكورسات
+Instructor~المدرّب
+Overview~نظرة عامة
+Curriculum~المحتوى
+Reviews~التقييمات
+About this course~عن الكورس
+Research users, sketch flows and build a clickable prototype for a real mobile app.~ادرس المستخدمين وارسم المسارات وابنِ نموذجًا تفاعليًا لتطبيق موبايل.
+At a glance~باختصار
+Lessons~الدروس
+Students~الطلاب
+Sign up to enroll~سجّل للاشتراك
+What's included~ماذا يشمل
+3 on-demand video lessons~3 دروس فيديو
+Reading material & resources~مواد للقراءة ومصادر
+Certificate of completion~شهادة إتمام
+Lifetime access~وصول مدى الحياة
+Watch on mobile, tablet & desktop~شاهد على الموبايل والتابلت والكمبيوتر
+Meet our instructors~تعرّف على المدرّبين
+Practitioners who teach what they do every day.~محترفون يعلّمون ما يمارسونه يوميًا.
+Senior Product Designer~مصممة منتجات أولى
+Frontend Engineering Lead~قائد هندسة الواجهات
+Data Analyst and Trainer~محللة بيانات ومدرّبة
+Startup and Brand Consultant~مستشار شركات ناشئة وعلامات تجارية
+Arabic Business Writing Coach~مدرّبة كتابة أعمال بالعربية
+Digital Marketing Strategist~خبير تسويق رقمي
+Teach on EduoraLearn~درّس على EduoraLearn
+Turn what you ship into a course thousands of learners actually finish.~حوّل خبرتك إلى كورس يُكمله آلاف المتعلمين.
+EduoraLearn instructors keep up to 85% of revenue, get editorial support, and ship to a curated audience that's actively looking for what they're teaching.~يحتفظ المدرّبون بما يصل إلى 85% من الإيراد، مع دعم تحريري وجمهور يبحث عمّا يقدمونه.
+Apply to teach~قدّم للتدريس
+See how it works~شاهد كيف تعمل
+Why teach with us~لماذا تدرّس معنا
+Built for instructors who want to ship — not wrangle a CMS.~مصممة لمن يريد النشر دون تعقيدات تقنية.
+Keep most of what you earn~احتفظ بمعظم أرباحك
+Instructors take home up to 85% of net revenue from their courses. Payouts go out twice a month with itemised statements.~حتى 85% من صافي الإيراد، ودفعتان شهريًا بكشف مفصل.
+Reach motivated learners~اوصل لمتعلمين متحمسين
+A curated catalog means your course is discovered by people actively looking for it — not buried under 30,000 lookalikes.~كتالوج منتقى يظهر كورسك لمن يبحث عنه فعلًا.
+Production tooling, not paperwork~أدوات إنتاج لا أوراق
+Drag-and-drop curriculum builder, video uploads with adaptive streaming, quiz authoring, certificates, and analytics — all in the box.~بناء المحتوى بالسحب والإفلات ورفع الفيديو والاختبارات والشهادات والإحصاءات.
+Editor support before launch~دعم تحريري قبل الإطلاق
+Every course goes through a friendly review with our learning team — outline feedback, lesson length suggestions, and a final QA pass before it ships.~يراجع فريقنا كل كورس: المخطط وطول الدروس وفحص نهائي للجودة.
+How it works~كيف تعمل
+From pitch to first payout in four steps.~من الفكرة إلى أول دفعة في أربع خطوات.
+Pitch your course idea~اعرض فكرتك
+Tell us what you want to teach, who it's for and what learners will build by the end. We respond within five business days with feedback or an invitation to apply.~أخبرنا ماذا ستعلّم ولمن وماذا سيبني المتعلم. نرد خلال خمسة أيام عمل.
+Build with our toolkit~ابنِ بأدواتنا
+Use the curriculum builder to outline modules, upload your videos and attach resources. Draft as long as you need — nothing goes live until you publish.~رتّب الوحدات وارفع الفيديوهات والمصادر. لا يظهر شيء قبل النشر.
+Review & launch~المراجعة والإطلاق
+Submit for editorial review. We give you actionable notes within seven days, and once you're ready, we coordinate the launch announcement to relevant cohorts.~أرسل للمراجعة، وتصلك ملاحظات خلال سبعة أيام، ثم ننسق إعلان الإطلاق.
+Earn, iterate, grow~اربح وطوّر
+Track enrollments, completion and earnings in your dashboard. Update lessons as the field evolves — learners keep up to date automatically.~تابع الاشتراكات والإتمام والأرباح، وحدّث دروسك في أي وقت.
+Earnings, plain and simple~أرباح واضحة
+You keep up to 85% of net revenue.~تحتفظ بما يصل إلى 85% من صافي الإيراد.
+Net revenue is what reaches your account after payment- processor fees and applicable taxes. EduoraLearn takes a flat 15% platform share — no opaque promotional discounts that quietly eat into your cut.~صافي الإيراد هو ما يصلك بعد رسوم الدفع والضرائب. حصة المنصة 15% ثابتة دون خصومات خفية.
+Twice-monthly payouts via Stripe Connect~دفعتان شهريًا عبر Stripe Connect
+Itemised statements with refunds & chargebacks broken out~كشف مفصل يشمل المبالغ المستردة
+No cross-promotion clauses or forced discounts~لا شروط ترويج ولا خصومات إجبارية
+Sample monthly payout~مثال لدفعة شهرية
+Enrollments (120 × $29)~الاشتراكات (120 × 29$)
+Refunds (3)~المستردات (3)
+Processor fees~رسوم الدفع
+Platform fee (15%)~حصة المنصة (15%)
+You receive~تستلم
+Illustrative only — your numbers depend on price, volume and applicable taxes.~للتوضيح فقط، وتختلف أرقامك حسب السعر والمبيعات والضرائب.
+Frequently asked~أسئلة شائعة
+The questions instructors ask before applying.~ما يسأله المدرّبون قبل التقديم.
+Do I need to be a professional educator?~هل يجب أن أكون معلمًا محترفًا؟
+No. Most of our top instructors are practitioners — engineers, designers, founders — teaching the things they ship at work. Our editorial team helps with pacing and structure so you can focus on substance.~لا. أغلب مدرّبينا ممارسون، وفريقنا يساعد في ترتيب المحتوى.
+What kind of courses perform best?~ما أفضل أنواع الكورسات؟
+Project-based courses that end with a tangible deliverable (a deployed app, a portfolio piece, a working API) consistently outperform open-ended content libraries. Aim for 2 to 6 hours of focused video — most of our top sellers sit in that range.~كورسات المشاريع التي تنتهي بناتج ملموس، بين ساعتين وست ساعات فيديو.
+How do payouts work?~كيف تُدفع الأرباح؟
+You configure a payout method in instructor settings (Stripe Connect today, with PayPal coming soon). We pay out the 1st and 16th of each month, with a transparent statement covering enrollments, refunds and platform fees.~تضبط طريقة الدفع في الإعدادات (Stripe Connect حاليًا وPayPal قريبًا). ندفع يومي 1 و16 من كل شهر.
+What about exclusivity?~وماذا عن الحصرية؟
+EduoraLearn does not require exclusivity. You can publish the same content elsewhere; we just ask that you keep the EduoraLearn edition feature-complete (no deliberately watered-down versions).~لا نشترط الحصرية، فقط أن تكون نسختنا كاملة.
+Ready to teach what you ship?~جاهز للتدريس؟
+The application takes about ten minutes. We respond within five business days.~التقديم عشر دقائق، ونرد خلال خمسة أيام عمل.
+Email the team~راسل الفريق
+Welcome back~أهلًا بعودتك
+Sign in to continue learning where you left off.~سجّل الدخول لتكمل من حيث توقفت.
+Email~البريد الإلكتروني
+Password~كلمة المرور
+Remember me~تذكرني
+Forgot password?~نسيت كلمة المرور؟
+Sign in~تسجيل الدخول
+New to EduoraLearn?~جديد على المنصة؟
+Create an account~أنشئ حسابًا
+Build skills that build careers — one focused lesson at a time.~مهارات تبني مستقبلك، درسًا بعد درس.
+Project-based courses~كورسات بالمشاريع
+Learn by building real-world projects with mentors who ship for a living.~تعلّم ببناء مشاريع حقيقية مع محترفين.
+A community that learns together~مجتمع يتعلم معًا
+Discussions, study groups, and live cohorts every Monday.~نقاشات ومجموعات دراسة ولقاءات كل اثنين.
+Verifiable certificates~شهادات موثقة
+Showcase what you finished with a sharable, signed certificate.~شارك ما أنجزته بشهادة موقعة.
+Join a community that learns by building.~انضم لمجتمع يتعلم بالتطبيق.
+Create your account~أنشئ حسابك
+Free forever for learners. No credit card required.~مجاني للمتعلمين دائمًا، دون بطاقة ائتمان.
+Full name~الاسم الكامل
+At least~على الأقل
+characters with letters and numbers.~أحرف، تشمل حروفًا وأرقامًا.
+Confirm password~تأكيد كلمة المرور
+I agree to the~أوافق على
+and~و
+Create account~إنشاء الحساب
+Already have an account?~لديك حساب؟
+Forgot your password?~نسيت كلمة المرور؟
+Enter the email associated with your account and we'll send you a reset link.~اكتب بريدك وسنرسل رابط إعادة التعيين.
+Send reset link~إرسال الرابط
+Remembered it?~تذكرتها؟
+Back to sign in~العودة لتسجيل الدخول
+
+Arabic~العربي
+English~الإنجليزي
+Mathematics~الرياضيات
+Physics~الفيزياء
+Chemistry~الكيمياء
+Biology~الأحياء
+Make clear school lessons reachable for every student with an internet connection.~نوصّل شرح واضح للمواد الدراسية لكل طالب عنده إنترنت.
+We are a small team of teachers and developers building a simpler way to study.~إحنا فريق صغير من المدرسين والمطورين بنبني طريقة أبسط للمذاكرة.
+Whether you teach Arabic, maths or physics, we give you the tools. You bring the teaching.~سواء بتدرّس عربي أو رياضيات أو فيزياء، إحنا علينا الأدوات وإنت عليك الشرح.
+Price (EGP)~السعر (بالجنيه)
+Enrollments (120 × 250 EGP)~الاشتراكات (120 × 250 ج.م)
+Active filters~الفلاتر المفعّلة
+Clear all~مسح الكل
+Couldn't load courses~تعذّر تحميل الكورسات
+Try again~حاول تاني
+No courses match your filters~مفيش كورسات بالفلاتر دي
+Try removing a filter or two — there's a lot waiting to be discovered.~شيل فلتر أو اتنين، فيه كتير تكتشفه.
+Reset filters~إعادة ضبط الفلاتر
+Quiz~اختبار
+Preview~معاينة
+The curriculum for this course hasn’t been published yet.~منهج الكورس لسه ما اتنشرش.
+No lessons in this section yet.~مفيش دروس في القسم ده لسه.
+section~قسم
+lesson~درس
+total length~المدة الكلية
+Enroll to unlock all lessons~اشترك لفتح كل الدروس
+Edit course~تعديل الكورس
+Continue learning~كمّل التعلم
+Your progress~تقدمك
+Preview this course~معاينة الكورس
+Enrolled~مشترك
+Course filters~فلاتر الكورسات
+Search~بحث
+Clear search~مسح البحث
+Price mode~نوع السعر
+Maximum price~أقصى سعر
+Instructors~المدرسين
+For Teaching~للمدرسين
+Search courses~ابحث في الكورسات
+Profile~الملف الشخصي
+Dashboard~لوحة التحكم
+Settings~الإعدادات
+Admin Console~لوحة الإدارة
+Log out~تسجيل الخروج
+Open user menu~قائمة المستخدم
+EduoraLearn — home~EduoraLearn — الرئيسية
+Primary~الرئيسي
+Notifications (coming soon)~الإشعارات (قريبًا)
+Open navigation menu~فتح القائمة
+Menu~القائمة
+Mobile~الموبايل
+Forgot password~نسيت كلمة السر
+Reset link sent~بعتنا رابط إعادة التعيين
+The link expires in 15 minutes. Be sure to check your spam folder if you don’t see it within a couple of minutes.~الرابط بينتهي خلال 15 دقيقة. لو ما وصلكش خلال دقيقتين راجع الرسايل المزعجة.
+Try a different email~جرّب إيميل تاني
+Sign in failed~فشل تسجيل الدخول
+Caps Lock is on~زر Caps Lock مفعّل
+Weak~ضعيفة
+Fair~مقبولة
+Strong~قوية
+Could not create account~تعذّر إنشاء الحساب
+Loading courses…~جاري تحميل الكورسات…
+Filters~الفلاتر
+Reset~إعادة ضبط
+Show~عرض
+Course not found~الكورس غير موجود
+This course may have been unpublished or the link is broken. Try browsing the catalog instead.~ممكن يكون الكورس اتشال أو الرابط غلط. جرّب تتصفح الكورسات.
+We couldn't load this course~تعذّر تحميل الكورس
+What you’ll learn~هتتعلم إيه
+Requirements~المتطلبات
+Topics~الموضوعات
+Instructor profile is not available.~بيانات المدرس غير متاحة.
+View public profile~عرض الملف العام
+Reviews are coming soon~التقييمات قريبًا
+Once learners start finishing this course you'll see their feedback here.~أول ما الطلاب يخلصوا الكورس هتلاقي آراءهم هنا.
+Continue~متابعة
+Loading player…~جاري تحميل المشغّل…
+No preview is available for this lesson.~مفيش معاينة للدرس ده.
+Page not found~الصفحة غير موجودة
+The page you were looking for doesn’t exist, was moved, or the link is broken. Let’s get you back on track.~الصفحة اللي بتدور عليها مش موجودة أو اتنقلت أو الرابط غلط.
+Back to home~الرجوع للرئيسية
+Think this is a mistake?~شايف إن ده خطأ؟
+Let us know~بلّغنا
+Completed~مكتمل
+In progress~قيد التقدم
+Not started~لم يبدأ
+lessons ·~درس ·
+% complete~% مكتمل
+Resume~استئناف
+Completed on~اكتمل في
+Download certificate~تحميل الشهادة
+Course~الكورس
+Progress~التقدم
+Status~الحالة
+All enrollments~كل الاشتراكات
+course~كورس
+in your library~في مكتبتك
+Search enrollments…~ابحث في اشتراكاتك…
+Search enrollments~البحث في الاشتراكات
+No matches~لا توجد نتائج
+Try a different search term to find a course in your library.~جرّب كلمة بحث تانية.
+View course page~صفحة الكورس
+Unenroll~إلغاء الاشتراك
+My Learning~تعلّمي
+Welcome back,~أهلًا بعودتك،
+Pick up where you left off, explore new topics, and keep building your learning streak.~كمّل من مكان ما وقفت، واكتشف موضوعات جديدة.
+Browse catalog~تصفح الكورسات
+Enrolled courses~كورساتي
+Completion rate~نسبة الإكمال
+We couldn’t load your library.~تعذّر تحميل مكتبتك.
+Retry~إعادة المحاولة
+You haven't enrolled in any courses yet~لسه ما اشتركتش في أي كورس
+Browse the catalog to find your first course and start learning today.~تصفح الكورسات وابدأ أول كورس النهارده.
+Explore courses~استكشف الكورسات
+Jump back into the courses you’re working through.~ارجع للكورسات اللي بتذاكرها.
+All caught up~خلصت كل حاجة
+You don't have any courses in progress. Explore the catalog or revisit a completed course.~مفيش كورسات قيد التقدم. استكشف الكورسات أو راجع كورس خلصته.
+Recommended for you~مقترح لك
+Trending courses picked from across the EduoraLearn catalog.~كورسات مختارة من EduoraLearn.
+View all →~عرض الكل ←
+Completed courses~الكورسات المكتملة
+Download a certificate to celebrate the win.~حمّل شهادتك واحتفل بإنجازك.
+Could not load this course.~تعذّر تحميل الكورس.
+Learning~التعلّم
+Lesson marked complete~تم إكمال الدرس
+Could not update progress.~تعذّر تحديث التقدم.
+Loading lesson…~جاري تحميل الدرس…
+We couldn't load this lesson~تعذّر تحميل الدرس
+Please try again in a moment.~حاول تاني بعد شوية.
+This course has no lessons yet~الكورس ده مفيهوش دروس لسه
+The instructor hasn't published any lessons for this course.~المدرس ما نشرش دروس للكورس ده لسه.
+Back to course~الرجوع للكورس
+Course progress~التقدم في الكورس
+Video unavailable~الفيديو غير متاح
+The instructor hasn't uploaded this lesson's video yet.~المدرس ما رفعش فيديو الدرس لسه.
+Next lesson in~الدرس الجاي خلال
+Cancel~إلغاء
+No content yet~مفيش محتوى لسه
+The instructor hasn't written this lesson yet.~المدرس ما كتبش الدرس ده لسه.
+Video lesson~درس فيديو
+Reading~قراءة
+Mark as complete~تحديد كمكتمل
+Take quiz~ابدأ الاختبار
+Show keyboard shortcuts~اختصارات لوحة المفاتيح
+Lesson navigation~التنقل بين الدروس
+Previous lesson~الدرس السابق
+Next lesson~الدرس التالي
+You're at the start~إنت في البداية
+You've reached the end~وصلت للنهاية
+Play / pause video~تشغيل / إيقاف الفيديو
+Toggle complete~تغيير حالة الإكمال
+Show this dialog~عرض النافذة دي
+Close dialogs~إغلاق النوافذ
+Keyboard shortcuts~اختصارات لوحة المفاتيح
+Stay in the flow without reaching for the mouse.~اتنقل من غير ما تستخدم الماوس.
+Could not load this quiz.~تعذّر تحميل الاختبار.
+Time's up — your answers were submitted.~الوقت خلص، وإجاباتك اتبعتت.
+Could not submit your quiz.~تعذّر إرسال الاختبار.
+Tab change detected — focus may be required to keep your attempt valid.~لاحظنا تغيير التبويب، ركّز في الاختبار عشان محاولتك تتحسب.
+Loading quiz…~جاري تحميل الاختبار…
+We couldn't load this quiz~تعذّر تحميل الاختبار
+Grading your answers…~جاري تصحيح إجاباتك…
+Hold tight — this only takes a moment.~استنى لحظة.
+Leave this quiz?~تخرج من الاختبار؟
+Your current answers will be discarded. You'll need to start over from the beginning.~إجاباتك الحالية هتتمسح وهتبدأ من الأول.
+Leave quiz~الخروج من الاختبار
+Keep going~كمّل
+No time limit~من غير وقت محدد
+Best score:~أفضل درجة:
+Back to lesson~الرجوع للدرس
+Start quiz~ابدأ الاختبار
+Question~سؤال
+Quiz progress~التقدم في الاختبار
+Choose one answer~اختار إجابة واحدة
+Previous~السابق
+Submit~إرسال
+Next~التالي
+Passed!~نجحت!
+Not yet~لسه
+Correct~صح
+Time spent~الوقت المستغرق
+Attempts~المحاولات
+Wrong~غلط
+Review your answers~راجع إجاباتك
+Correct answer~الإجابة الصحيحة
+Your answer~إجابتك
+Explanation:~الشرح:
+You didn't answer this question.~ما جاوبتش على السؤال ده.
+Retake quiz~إعادة الاختبار
+Expand curriculum~فتح المنهج
+Course curriculum~منهج الكورس
+Course content~محتوى الكورس
+Collapse curriculum~طي المنهج
+Skip to player~الانتقال للمشغّل
+Enter your current password.~اكتب كلمة السر الحالية.
+Enter a new password.~اكتب كلمة سر جديدة.
+New password must differ from the current one.~لازم كلمة السر الجديدة تختلف عن الحالية.
+Passwords do not match.~كلمتا السر مش متطابقتين.
+Account settings~إعدادات الحساب
+Signed out from every other device.~تم تسجيل الخروج من كل الأجهزة التانية.
+Could not sign out other devices.~تعذّر الخروج من الأجهزة التانية.
+Password updated.~تم تحديث كلمة السر.
+Could not update password.~تعذّر تحديث كلمة السر.
+Email address~البريد الإلكتروني
+Your sign-in identity. Email changes are not supported yet — reach out to support if you need this.~ده إيميل الدخول. تغييره مش متاح حاليًا، تواصل مع الدعم لو محتاج.
+Change password~تغيير كلمة السر
+Use at least~استخدم على الأقل
+Current password~كلمة السر الحالية
+New password~كلمة السر الجديدة
+Confirm new password~تأكيد كلمة السر الجديدة
+Update password~تحديث كلمة السر
+Active sessions~الجلسات النشطة
+Signing out everywhere ends every other browser, tab and device you're currently logged into. Use it if you suspect somebody else has access to your account.~تسجيل الخروج من كل مكان بينهي كل الجلسات التانية. استخدمه لو شاكك إن حد دخل حسابك.
+Sign out from all other devices~الخروج من كل الأجهزة التانية
+Delete account~حذف الحساب
+This permanently removes your profile, enrollments, progress, and quiz history. This action cannot be undone.~ده بيمسح ملفك واشتراكاتك وتقدمك ونتائجك نهائيًا، ومينفعش ترجّعهم.
+Delete my account~احذف حسابي
+Sign out from all devices?~تخرج من كل الأجهزة؟
+Every other session — browsers, mobile, anywhere you're signed in — will be revoked. You'll stay signed in here until you sign out manually.~كل الجلسات التانية هتتقفل، وهتفضل داخل هنا لحد ما تخرج بنفسك.
+Sign out everywhere~الخروج من كل مكان
+Enter your password.~اكتب كلمة السر.
+Your account has been deleted.~تم حذف حسابك.
+Could not delete account.~تعذّر حذف الحساب.
+Delete account?~تحذف الحساب؟
+This action is permanent. We cannot recover your data after deletion.~الإجراء ده نهائي ومينفعش نرجّع بياناتك بعده.
+Keep account~الاحتفاظ بالحساب
+Your password~كلمة السر
+This protects against accidental deletion.~ده لحمايتك من الحذف بالغلط.
+Couldn't delete account~تعذّر حذف الحساب
+Light~فاتح
+Dark~داكن
+System~حسب الجهاز
+Small~صغير
+Medium~متوسط
+Large~كبير
+Compact~مضغوط
+Comfortable~مريح
+Spacious~واسع
+Appearance settings~إعدادات المظهر
+Appearance~المظهر
+Customise how EduoraLearn looks and feels. Changes apply instantly.~غيّر شكل EduoraLearn على مزاجك. التغييرات بتظهر فورًا.
+Theme~السمة
+Match your operating system or pick a fixed look.~امشي مع نظام جهازك أو اختار شكل ثابت.
+Font size~حجم الخط
+Scales body text across the app.~بيغير حجم النص في المنصة كلها.
+Content density~كثافة المحتوى
+Tighten or relax spacing in lists and cards.~قلّل أو زوّد المسافات في القوائم والكروت.
+Animations~الحركات
+Disable to honour reduced-motion preferences platform-wide.~اقفلها لو عايز حركة أقل في المنصة.
+Notification settings~إعدادات الإشعارات
+Notifications~الإشعارات
+Choose which transactional emails reach your inbox. We never send marketing without your explicit opt-in.~اختار الرسايل اللي توصلك. مش بنبعت تسويق من غير موافقتك.
+Enrollment confirmations~تأكيدات الاشتراك
+Email me a receipt every time I enroll in a new course.~ابعتلي إيصال كل ما أشترك في كورس.
+Quiz results~نتائج الاختبارات
+Email me when a quiz attempt finishes grading (pass or fail).~ابعتلي لما الاختبار يتصحح.
+Playback settings~إعدادات التشغيل
+Playback~التشغيل
+Defaults applied to every lesson video. You can still override per-lesson from the player.~الإعدادات الافتراضية لفيديوهات الدروس، وتقدر تغيرها من المشغّل.
+Autoplay next lesson~تشغيل الدرس التالي تلقائيًا
+When a lesson finishes, automatically queue the next one.~لما الدرس يخلص، اللي بعده يشتغل لوحده.
+Default playback speed~سرعة التشغيل الافتراضية
+Applied each time the player mounts.~بتتطبق كل ما المشغّل يفتح.
+Privacy settings~إعدادات الخصوصية
+Privacy~الخصوصية
+Choose what other learners can see on your public profile.~اختار الطلاب التانيين يشوفوا إيه في ملفك العام.
+Show email on my public profile~إظهار الإيميل في ملفي العام
+Show enrolled course count~إظهار عدد الكورسات
+Display how many courses you're learning. Individual course names are never shared.~اعرض عدد كورساتك من غير أسمائها.
+Name is required.~الاسم مطلوب.
+Name must be at least 2 characters.~الاسم لازم حرفين على الأقل.
+Profile settings~إعدادات الملف الشخصي
+Unsupported format. Use JPG, PNG, or WebP.~صيغة غير مدعومة. استخدم JPG أو PNG أو WebP.
+Avatar must be 2 MB or smaller.~الصورة لازم تكون 2 ميجا أو أقل.
+Avatar uploaded — save to apply.~تم رفع الصورة، احفظ عشان تتطبق.
+Could not upload avatar.~تعذّر رفع الصورة.
+Profile updated.~تم تحديث الملف.
+Could not save profile.~تعذّر حفظ الملف.
+Profile photo~صورة الملف
+JPG, PNG, or WebP. Max 2 MB.~JPG أو PNG أو WebP، بحد أقصى 2 ميجا.
+Remove avatar~حذف الصورة
+Display name~الاسم الظاهر
+How should we call you?~تحب نناديك بإيه؟
+Headline~العنوان المختصر
+A one-line tagline shown under your name.~سطر واحد بيظهر تحت اسمك.
+Bio~نبذة
+Tell other learners and instructors a little about yourself.~عرّف الطلاب والمدرسين بنفسك.
+What do you teach? What are you learning right now?~بتدرّس إيه؟ أو بتتعلم إيه دلوقتي؟
+Discard changes~تجاهل التغييرات
+Save changes~حفظ التغييرات
+Account~الحساب
+Settings section~أقسام الإعدادات
+Manage your profile, preferences, and account.~إدارة ملفك وتفضيلاتك وحسابك.
+Verify email~تأكيد الإيميل
+Your email is verified. You can dive into your courses now.~تم تأكيد إيميلك. تقدر تبدأ كورساتك.
+Verification link is invalid or has expired.~رابط التأكيد غير صالح أو انتهى.
+Verifying your email…~جاري تأكيد إيميلك…
+Go to dashboard~الذهاب للوحة التحكم
+Sign in to continue~سجّل الدخول للمتابعة
+Resend verification~إعادة إرسال التأكيد
+Email verification~تأكيد البريد الإلكتروني
+Confirming your account so we can keep it secure.~بنأكد حسابك عشان يفضل آمن.
+Verify your email~أكّد إيميلك
+Email verified~تم تأكيد الإيميل
+You're all set~كله تمام
+Your email is already verified. Jump back into your dashboard whenever you're ready.~إيميلك متأكد بالفعل. ارجع للوحتك في أي وقت.
+Email is required.~الإيميل مطلوب.
+Enter a valid email address.~اكتب إيميل صحيح.
+If your account is unverified, a new link is on the way.~لو حسابك مش متأكد، هيوصلك رابط جديد.
+Could not resend right now. Try again shortly.~تعذّر الإرسال دلوقتي، جرّب بعد شوية.
+Check your inbox~راجع بريدك
+We sent a verification link to your email. Click it to activate your account.~بعتنا رابط تأكيد على إيميلك. اضغط عليه لتفعيل الحساب.
+Wrong account?~مش حسابك؟
+Sign in with a different one~ادخل بحساب تاني
+Didn't get the email?~الإيميل ما وصلش؟
+Check your spam folder, or click below to send it again. Links expire after 24 hours.~راجع الرسايل المزعجة أو ابعته تاني. الرابط بينتهي بعد 24 ساعة.
+Resend verification email~إعادة إرسال رسالة التأكيد
+Password is required.~كلمة السر مطلوبة.
+Mix at least one letter and one number.~لازم حرف ورقم على الأقل.
+Please confirm your password.~أكّد كلمة السر.
+Reset password~إعادة تعيين كلمة السر
+Password reset. Please sign in with your new password.~تم تغيير كلمة السر، ادخل بالجديدة.
+Could not reset your password.~تعذّر إعادة تعيين كلمة السر.
+Choose a new password~اختار كلمة سر جديدة
+Make it something memorable but hard to guess. Once reset, every other device will be signed out.~خليها سهلة تفتكرها وصعب تتخمن. بعد التغيير هتخرج من كل الأجهزة.
+Need a new link?~محتاج رابط جديد؟
+Request another reset~اطلب رابط تاني
+Couldn't reset password~تعذّر إعادة التعيين
+Hide password~إخفاء كلمة السر
+Show password~إظهار كلمة السر
+Project-based by default~التطبيق هو الأساس
+Every course ends in something you can show: a deployed app, a working API, a portfolio piece. Lessons exist to unblock the project, not the other way around.~كل كورس بينتهي بحاجة تقدر تعرضها، والدروس موجودة عشان تساعدك تطبق.
+Honest pricing & permanence~أسعار واضحة ووصول مستمر
+No bait-and-switch sales, no “lifetime access” asterisks. If a course is removed by an instructor, paid learners keep access for at least 12 months.~من غير عروض مضللة. لو مدرس شال كورس، اللي دفع يفضل عنده وصول 12 شهر على الأقل.
+Community over content firehose~مجتمع مش كومة محتوى
+A small, active discussion forum and weekly cohort calls beat a library of 30,000 abandoned courses. We curate aggressively and keep the catalog focused.~منتدى صغير نشط ولقاءات أسبوعية أهم من آلاف الكورسات المهملة. بنختار المحتوى بعناية.
+Every certificate carries a signed ID that can be checked against our public registry — so what you finished can't be faked, and what you didn't can't be claimed.~كل شهادة ليها رقم موقّع يتراجع في السجل العام، فمينفعش تتزور.
+Accessibility is not an add-on.~سهولة الوصول أساسية.
+WCAG 2.1 AA is the floor we ship to, not a stretch goal we promise for next quarter. Keyboard navigation, screen-reader labels and reduced-motion support are part of every PR.~بنستهدف معيار WCAG 2.1 AA: لوحة المفاتيح وقارئ الشاشة وتقليل الحركة.
+Performance is a feature.~السرعة ميزة.
+Pages load in under two seconds on a mid-range phone over 4G. We measure it, regress on it, and refuse to merge work that breaks it.~الصفحات بتفتح في أقل من ثانيتين على موبايل متوسط وشبكة 4G، وبنقيس ده.
+Privacy is the default.~الخصوصية هي الأساس.
+No advertising trackers, no fingerprinting, no selling data. The only cookies we set are the ones the platform literally cannot run without.~من غير متتبعات إعلانية ولا بيع بيانات. بنستخدم الكوكيز الضرورية بس.
+Open by design.~الشفافية في التصميم.
+Public roadmap, public changelog, public status page. Surprises belong in fiction, not in software your career depends on.~خطة وتحديثات وحالة الخدمة متاحين للكل.
+Active learners~طلاب نشطين
+Published courses~كورسات منشورة
+Course-completion satisfaction~رضا عن إكمال الكورسات
+Self-serve learning~تعلّم ذاتي
+Learn what EduoraLearn is, who builds it, and the mission behind the platform — practical, project-based learning for everyone.~اعرف يعني إيه EduoraLearn ومين وراها وهدفها.
+About EduoraLearn~عن EduoraLearn
+Practical, project-based learning — built for the careers people actually want.~تعلّم عملي قائم على التطبيق.
+We started EduoraLearn because the gap between “watched a tutorial” and “shipped something real” was getting wider, not smaller. Our courses are short, opinionated and end with you having built the thing.~بدأنا EduoraLearn عشان الفرق بين إنك تتفرج على شرح وإنك تطبق كان بيكبر. كورساتنا قصيرة وبتنتهي بتطبيق.
+Our mission~رسالتنا
+We don't believe in the “course library you'll never finish” model. Every EduoraLearn course is split into short lessons with quizzes to check what you understood.~مش مؤمنين بمكتبة كورسات عمرك ما هتخلصها. كل كورس مقسم لدروس قصيرة واختبارات تتأكد بيها من فهمك.
+What makes EduoraLearn different~إيه اللي يميز EduoraLearn
+Four product pillars we won't compromise on.~أربع أساسيات مش بنتنازل عنها.
+How we build~إزاي بنشتغل
+Four principles you can hold us to.~أربع مبادئ تقدر تحاسبنا عليها.
+Ready to build something this weekend?~جاهز تبدأ الأسبوع ده؟
+Browse the catalog, pick a course that ships in a single afternoon, and start where you are.~تصفح الكورسات واختار واحد وابدأ من مكانك.
+Create a free account~اعمل حساب مجاني
+Create course~إنشاء كورس
+Back to dashboard~الرجوع للوحة
+Create a new course~إنشاء كورس جديد
+Outline the basics now — you can keep refining lessons, quizzes, and pricing afterwards. Nothing is published until you submit it for review.~اكتب الأساسيات دلوقتي وكمّل بعدين. مفيش حاجة بتتنشر قبل ما ترسلها للمراجعة.
+This course either doesn't exist or it isn't in your catalog.~الكورس ده مش موجود أو مش ضمن كورساتك.
+Edit your course details, then jump to the curriculum builder when you're ready to add lessons.~عدّل بيانات الكورس، وبعدين افتح منشئ المنهج لإضافة الدروس.
+Go to curriculum~الذهاب للمنهج
+Could not save the new order.~تعذّر حفظ الترتيب.
+Curriculum builder~منشئ المنهج
+Could not load the curriculum.~تعذّر تحميل المنهج.
+Section renamed.~تم تغيير اسم القسم.
+Section added.~تمت إضافة القسم.
+Section deleted.~تم حذف القسم.
+Could not delete section.~تعذّر حذف القسم.
+Could not load lesson details.~تعذّر تحميل الدرس.
+Lesson saved.~تم حفظ الدرس.
+Lesson added.~تمت إضافة الدرس.
+Lesson deleted.~تم حذف الدرس.
+Could not delete lesson.~تعذّر حذف الدرس.
+We couldn't load the curriculum~تعذّر تحميل المنهج
+Back to course settings~الرجوع لإعدادات الكورس
+Course details~بيانات الكورس
+Preview public page~معاينة الصفحة العامة
+Every lesson and quiz inside this section will be permanently removed. This cannot be undone.~كل الدروس والاختبارات في القسم هتتمسح نهائيًا.
+The lesson and any attached quiz will be permanently removed. This cannot be undone.~الدرس واختباره هيتمسحوا نهائيًا.
+Delete section~حذف القسم
+Delete lesson~حذف الدرس
+Draft~مسودة
+Pending~قيد المراجعة
+Published~منشور
+Rejected~مرفوض
+Archived~مؤرشف
+Filter courses by status~تصفية الكورسات حسب الحالة
+Updated~آخر تحديث
+Actions~إجراءات
+Untitled course~كورس بدون عنوان
+Edit details~تعديل البيانات
+Submit for review~إرسال للمراجعة
+Archive~أرشفة
+Delete~حذف
+Edit & resubmit~تعديل وإعادة إرسال
+Submission rejected.~تم رفض الكورس.
+No reason was provided. Address the feedback and resubmit when ready.~مفيش سبب مذكور. عالج الملاحظات وأعد الإرسال.
+Instructor Dashboard~لوحة المدرس
+Could not load your courses.~تعذّر تحميل كورساتك.
+Could not submit course. Please try again.~تعذّر الإرسال، حاول تاني.
+Archived courses are hidden from the public catalog and cannot accept new enrollments. You can restore them later from the archived filter.~الكورسات المؤرشفة مخفية ومش بتقبل اشتراكات جديدة، وتقدر ترجعها بعدين.
+Archive course~أرشفة الكورس
+This permanently removes the course, all sections, lessons, and quizzes. Existing student enrollments will be detached. This action cannot be undone.~ده بيمسح الكورس وأقسامه ودروسه واختباراته نهائيًا ويلغي ربط المشتركين.
+Delete course~حذف الكورس
+Hello,~أهلًا،
+Manage your catalog, track student growth, and ship your next course.~أدر كورساتك وتابع طلابك وأضف كورس جديد.
+New Course~كورس جديد
+We couldn't load your courses.~تعذّر تحميل كورساتك.
+Total courses~إجمالي الكورسات
+Nothing published yet~مفيش حاجة منشورة
+Total students~إجمالي الطلاب
+Publish a course to enroll students~انشر كورس عشان الطلاب يشتركوا
+Across all courses~في كل الكورسات
+Total revenue~إجمالي الإيرادات
+Lifetime gross from paid enrollments~إجمالي الاشتراكات المدفوعة
+Avg rating~متوسط التقييم
+No ratings yet~مفيش تقييمات
+Create your first course to start teaching~أنشئ أول كورس وابدأ التدريس
+Outline your curriculum, upload lessons, and publish to the EduoraLearn catalog when you're ready.~جهّز المنهج وارفع الدروس وانشر في EduoraLearn.
+My courses~كورساتي
+No courses match this filter~مفيش كورسات بالفلتر ده
+Try a different status filter or create a new course.~جرّب فلتر تاني أو أنشئ كورس.
+New course~كورس جديد
+Status legend:~دليل الحالات:
+Pick a correct answer.~اختار إجابة صحيحة.
+Quiz builder~منشئ الاختبارات
+Fix the highlighted issues before saving.~صلّح الأخطاء المحددة قبل الحفظ.
+Quiz saved.~تم حفظ الاختبار.
+Quiz created.~تم إنشاء الاختبار.
+Could not save the quiz.~تعذّر حفظ الاختبار.
+Quiz deleted.~تم حذف الاختبار.
+Could not delete the quiz.~تعذّر حذف الاختبار.
+Lesson not found~الدرس غير موجود
+The lesson either doesn't exist or it isn't in your catalog.~الدرس مش موجود أو مش ضمن كورساتك.
+We couldn't load the quiz~تعذّر تحميل الاختبار
+Back to curriculum~الرجوع للمنهج
+Edit quiz~تعديل الاختبار
+New quiz~اختبار جديد
+Attached to lesson~مرتبط بالدرس
+Delete this quiz?~تحذف الاختبار؟
+The quiz will vanish from the lesson and learners will no longer see it. Existing student attempts stay in their history. This cannot be undone.~الاختبار هيختفي من الدرس، ومحاولات الطلاب هتفضل في سجلهم.
+Delete quiz~حذف الاختبار
+Quiz details~بيانات الاختبار
+What learners see before they start.~اللي الطلاب بيشوفوه قبل البدء.
+Title~العنوان
+Description~الوصف
+Optional — explain what this quiz covers.~اختياري: الاختبار بيغطي إيه.
+A short summary, learning objectives, or expectations.~ملخص قصير أو أهداف أو توقعات.
+Passing score~درجة النجاح
+Minimum percentage learners must reach to pass.~أقل نسبة للنجاح.
+Set a time limit~تحديد وقت
+Learners can take as long as they need.~الطلاب ياخدوا وقتهم.
+Time limit in minutes~الوقت بالدقايق
+No questions yet~مفيش أسئلة
+Quizzes need at least one question. Add the first one to get started.~الاختبار محتاج سؤال واحد على الأقل.
+Drag to reorder question~اسحب لترتيب السؤال
+Move question up~نقل السؤال لفوق
+Move question down~نقل السؤال لتحت
+Question actions~إجراءات السؤال
+Duplicate question~تكرار السؤال
+Delete question~حذف السؤال
+What do you want to ask?~عايز تسأل إيه؟
+Answer options~الاختيارات
+Select the radio next to the correct answer.~حدد الإجابة الصحيحة.
+Mark as correct answer~تحديد كإجابة صحيحة
+Add option~إضافة اختيار
+Explanation (optional)~الشرح (اختياري)
+Shown after the learner submits. Useful for teaching the why.~بيظهر للطالب بعد الإرسال.
+Explain why the correct answer is right.~اشرح ليه الإجابة صحيحة.
+Add question~إضافة سؤال
+Ready to save~جاهز للحفظ
+Save quiz~حفظ الاختبار
+Preview mode~وضع المعاينة
+This is exactly what learners will see — the answer key is hidden, just like the live quiz. Toggle preview off to keep editing.~ده اللي الطالب هيشوفه بدون الإجابات. اقفل المعاينة للتعديل.
+Untitled quiz~اختبار بدون عنوان
+Draft has unresolved issues~المسودة فيها مشاكل
+Some fields still need attention before learners can take this quiz.~فيه خانات محتاجة تتظبط قبل ما الطلاب يحلوا.
+Untitled question~سؤال بدون عنوان
+Add at least one question to preview the quiz.~أضف سؤال للمعاينة.
+Pick a category so learners can find your course.~اختار تصنيف.
+Pick a difficulty level.~اختار المستوى.
+Saved~تم الحفظ
+No changes saved yet.~مفيش تغييرات محفوظة.
+Auto-saving…~حفظ تلقائي…
+Save your draft to claim a spot in the catalog. You can keep editing afterwards.~احفظ المسودة وكمّل تعديل بعدين.
+Published course~كورس منشور
+Only marketing copy, taxonomy lists, and the cover image can be edited inline. Title, price, and difficulty are locked to protect enrolled students.~تقدر تعدل الوصف والتصنيفات والغلاف بس. العنوان والسعر والمستوى مقفولين لحماية المشتركين.
+Save as draft~حفظ كمسودة
+Fix the highlighted fields before submitting for review.~صلّح الخانات المحددة قبل الإرسال.
+Save your changes before submitting for review.~احفظ التغييرات قبل الإرسال.
+Please fix the highlighted fields before saving.~صلّح الخانات المحددة قبل الحفظ.
+Course created — let's add lessons.~تم إنشاء الكورس، يلا نضيف الدروس.
+Course id missing.~رقم الكورس ناقص.
+Course saved.~تم حفظ الكورس.
+Draft saved~تم حفظ المسودة
+Could not save course. Please try again.~تعذّر حفظ الكورس.
+Submitted for review.~تم الإرسال للمراجعة.
+Could not submit course for review.~تعذّر الإرسال للمراجعة.
+Course archived.~تمت أرشفة الكورس.
+Course deleted.~تم حذف الكورس.
+Some fields need your attention~فيه خانات محتاجة مراجعة
+Basics~الأساسيات
+The headline learners see first.~أول حاجة الطالب بيشوفها.
+Course title~عنوان الكورس
+Short description~وصف قصير
+Used in catalog cards and previews.~بيظهر في كروت الكورسات.
+Hook a learner in one line.~سطر يشد الطالب.
+Full description~الوصف الكامل
+Walk learners through what this course covers, who it is for, and the outcomes they can expect.~اشرح محتوى الكورس ولمين والنتائج المتوقعة.
+Classification~التصنيف
+Helps learners discover your course.~بيساعد الطلاب يلاقوا كورسك.
+Choose category~اختار تصنيف
+Pricing~التسعير
+Free or paid — switch at any time before publishing.~مجاني أو مدفوع، وتقدر تغيره قبل النشر.
+Paid course~كورس مدفوع
+Free course~كورس مجاني
+Learners are charged the price below at enrollment.~الطالب بيدفع السعر ده عند الاشتراك.
+Anyone can enroll without payment.~أي حد يشترك من غير دفع.
+Between 0 and 9,999 EGP.~من 0 إلى 9,999 جنيه.
+Tags~الوسوم
+Searchable keywords. Up to 10.~كلمات بحث، لحد 10.
+Type a tag and press Enter…~اكتب وسم واضغط Enter…
+What you'll teach~هتدرّس إيه
+Bullet points learners will see at the top of the course page.~نقاط تظهر أعلى صفحة الكورس.
+Learning outcomes~نواتج التعلم
+Start each line with an action verb (build, design, deploy…)~ابدأ كل سطر بفعل (يفهم، يحل، يطبق…)
+Add outcome~إضافة ناتج
+What learners need before starting.~اللي الطالب محتاجه قبل ما يبدأ.
+Skills, tooling, or prior knowledge you assume.~مهارات أو معرفة سابقة مطلوبة.
+Add requirement~إضافة متطلب
+Cover image~صورة الغلاف
+The first thing learners see on the catalog.~أول حاجة تظهر في الكتالوج.
+Archived courses are hidden from the public catalog and cannot accept new enrollments. Existing students keep their access.~الكورسات المؤرشفة مخفية ومش بتقبل اشتراكات، والمشتركين يفضل عندهم وصول.
+Drag to reorder~اسحب للترتيب
+Move lesson up~نقل الدرس لفوق
+Move lesson down~نقل الدرس لتحت
+Lesson actions~إجراءات الدرس
+Edit lesson~تعديل الدرس
+Add quiz~إضافة اختبار
+Drag to reorder section~اسحب لترتيب القسم
+Move section up~نقل القسم لفوق
+Move section down~نقل القسم لتحت
+Section actions~إجراءات القسم
+Rename section~تغيير اسم القسم
+Add lesson~إضافة درس
+No lessons yet — add the first one to get started.~مفيش دروس، أضف أول درس.
+Add section~إضافة قسم
+No sections yet~مفيش أقسام
+Group lessons into chapters so learners can navigate your course.~قسّم الدروس لفصول عشان التنقل يسهل.
+Add your first section~أضف أول قسم
+Cover image updated.~تم تحديث الغلاف.
+Upload failed. Please try again.~فشل الرفع، حاول تاني.
+Course cover preview~معاينة الغلاف
+Replace~استبدال
+Remove cover image~حذف الغلاف
+Drag & drop a cover image~اسحب صورة الغلاف هنا
+Uploading…~جاري الرفع…
+Upload~رفع
+Vimeo~Vimeo
+Video~فيديو
+Streamed lesson with a player.~درس فيديو بمشغّل.
+Inline rich text content.~محتوى مكتوب.
+Content~المحتوى
+Pick a lesson type.~اختار نوع الدرس.
+Video URL is required.~رابط الفيديو مطلوب.
+Video URL must be a valid HTTPS link.~لازم رابط HTTPS صحيح.
+Duration must be a positive number of seconds.~المدة لازم تكون رقم موجب بالثواني.
+Type the lesson runtime in seconds.~اكتب مدة الدرس بالثواني.
+Reading lessons need at least a few words of content.~درس القراءة محتاج كلام على الأقل.
+Video provider~مصدر الفيديو
+Couldn't detect a YouTube video id from that URL.~مقدرناش نحدد فيديو YouTube من الرابط.
+Couldn't detect a Vimeo video id from that URL.~مقدرناش نحدد فيديو Vimeo من الرابط.
+Vimeo · #~Vimeo · #
+Fix the highlighted fields before saving.~صلّح الخانات المحددة قبل الحفظ.
+Could not save lesson. Please try again.~تعذّر حفظ الدرس.
+Add a lesson~إضافة درس
+Lesson title~عنوان الدرس
+Lesson type~نوع الدرس
+Free preview~معاينة مجانية
+Lets non-enrolled visitors play this lesson on the marketing page.~يخلي غير المشتركين يشوفوا الدرس.
+Source~المصدر
+Where this video lives.~مكان الفيديو.
+Must be an HTTPS link.~لازم رابط HTTPS.
+Duration (seconds)~المدة (ثانية)
+Filled automatically after upload — adjust only if Cloudinary mis-detected.~بتتملي تلقائيًا بعد الرفع، عدّلها لو غلط.
+Hint: YouTube duration shows next to the video title.~مدة فيديو YouTube بتظهر جنب العنوان.
+Plain text only — line breaks are preserved as the student sees them. Markdown is welcome but rendered as-is.~نص عادي، والسطور بتظهر زي ما كتبتها.
+Nothing to preview yet.~مفيش حاجة للمعاينة.
+Lesson content~محتوى الدرس
+Up to~بحد أقصى
+Write the lesson body here…~اكتب الدرس هنا…
+Estimated reading time (seconds)~وقت القراءة التقريبي (ثانية)
+Used by the catalog and progress tracker.~بيستخدم في الكتالوج ومتابعة التقدم.
+Back~رجوع
+Create lesson~إنشاء الدرس
+Save lesson~حفظ الدرس
+No video yet~مفيش فيديو
+Open the editor to write the lesson body.~افتح المحرر لكتابة الدرس.
+Has quiz~فيه اختبار
+Pick a lesson to preview~اختار درس للمعاينة
+Click any lesson in the curriculum to see exactly what enrolled learners will experience.~اضغط على أي درس عشان تشوفه زي الطالب.
+Could not save section. Please try again.~تعذّر حفظ القسم.
+Add a section~إضافة قسم
+Sections group related lessons into chapters.~الأقسام بتجمع الدروس في فصول.
+Pick a clear, descriptive name learners will recognize.~اختار اسم واضح.
+Create section~إنشاء القسم
+Section title~عنوان القسم
+Unsupported format. Use MP4, WebM, or MOV.~صيغة غير مدعومة. استخدم MP4 أو WebM أو MOV.
+Video uploaded.~تم رفع الفيديو.
+Remove video~حذف الفيديو
+Drag & drop a video file~اسحب ملف الفيديو هنا
+Newest first~الأحدث أولًا
+Oldest first~الأقدم أولًا
+Title (A → Z)~العنوان (أ ← ي)
+Most enrollments~الأكثر اشتراكًا
+Price (low → high)~السعر (من الأقل)
+Filter by status~تصفية حسب الحالة
+View detail~عرض التفاصيل
+Approve~قبول
+Reject…~رفض…
+Force archive~أرشفة إجبارية
+Force delete…~حذف إجباري…
+Reject submission?~ترفض الكورس؟
+Share what needs to change so the instructor can address the feedback before resubmitting.~اكتب المطلوب تعديله عشان المدرس يعالجه قبل إعادة الإرسال.
+Reject submission~رفض الكورس
+A rejection reason needs at least~سبب الرفض لازم على الأقل
+Force delete course?~تحذف الكورس إجباريًا؟
+This cascade is irreversible. Make sure you've reviewed what will be wiped.~الحذف ده نهائي، راجع اللي هيتمسح.
+Force delete~حذف إجباري
+All sections and lessons~كل الأقسام والدروس
+All quizzes attached to this course~كل اختبارات الكورس
+Every quiz attempt students have submitted~كل محاولات الطلاب
+Every enrollment, including paid ones~كل الاشتراكات حتى المدفوعة
+The course document itself~الكورس نفسه
+Consider~فكّر في
+I understand this cannot be undone~أنا فاهم إن ده مينفعش يترجع
+Courses · Admin~الكورسات · الأدمن
+Could not load courses.~تعذّر تحميل الكورسات.
+Could not approve course.~تعذّر قبول الكورس.
+Could not reject course.~تعذّر رفض الكورس.
+Could not archive course.~تعذّر أرشفة الكورس.
+Could not delete course.~تعذّر حذف الكورس.
+Loading catalog…~جاري تحميل الكتالوج…
+Open review queue~فتح قائمة المراجعة
+Search by title…~ابحث بالعنوان…
+We couldn't load the catalog.~تعذّر تحميل الكتالوج.
+No courses match these filters~مفيش كورسات بالفلاتر دي
+Try clearing the search or switching the status filter.~امسح البحث أو غيّر الحالة.
+Page~صفحة
+Archive course?~تأرشف الكورس؟
+Archived courses leave the public catalog. Students keep access to lessons they were enrolled in.~الكورس هيختفي من الكتالوج، والمشتركين يفضل عندهم وصول.
+Platform overview~نظرة على المنصة
+Headline counters, recent activity, and the moderation queue at a glance.~الأرقام الأساسية والنشاط الأخير وقائمة المراجعة.
+No enrollments yet — once students join, daily activity will show up here.~مفيش اشتراكات لسه.
+Enrollments over the last 30 days~الاشتراكات خلال آخر 30 يوم
+Last 7 days~آخر 7 أيام
+Earlier 23 days (estimate)~الـ23 يوم السابقة (تقديري)
+No courses yet — once instructors publish, the breakdown will appear here.~مفيش كورسات لسه.
+Course status distribution~توزيع حالات الكورسات
+Nothing here yet~مفيش حاجة لسه
+Admin Dashboard~لوحة الأدمن
+Failed to load stats.~تعذّر تحميل الإحصائيات.
+Failed to load registrations.~تعذّر تحميل التسجيلات.
+Failed to load submissions.~تعذّر تحميل الطلبات.
+Users~المستخدمين
+Enrollments~الاشتراكات
+Quiz attempts~محاولات الاختبار
+Enrollments — last 30 days~الاشتراكات — آخر 30 يوم
+Recent activity, with the past week emphasised~النشاط الأخير مع إبراز آخر أسبوع
+New registrations~تسجيلات جديدة
+Latest 10 accounts created~آخر 10 حسابات
+View all users →~عرض كل المستخدمين ←
+New accounts will appear here as people sign up.~الحسابات الجديدة هتظهر هنا.
+Course submissions~طلبات الكورسات
+Latest 10 courses awaiting review~آخر 10 كورسات في انتظار المراجعة
+Open review queue →~فتح قائمة المراجعة ←
+When instructors submit courses for review they'll show up here.~الكورسات المرسلة للمراجعة هتظهر هنا.
+Unknown instructor~مدرس غير معروف
+Submitted~تم الإرسال
+View as student →~عرض كطالب ←
+The instructor sees this exact text in their dashboard. Be specific so they can address it before resubmitting.~المدرس هيشوف النص ده، فخليه واضح.
+Pending review · Admin~قيد المراجعة · الأدمن
+Could not load the review queue.~تعذّر تحميل قائمة المراجعة.
+Pending review~قيد المراجعة
+Loading queue…~جاري التحميل…
+Inbox zero — beautiful.~مفيش حاجة مستنية.
+Refresh~تحديث
+We couldn't load the queue.~تعذّر تحميل القائمة.
+All clear — no courses awaiting review.~مفيش كورسات في انتظار المراجعة.
+When instructors submit new submissions they'll line up here in the order they were received.~الطلبات الجديدة هتظهر بترتيب وصولها.
+All roles~كل الأدوار
+Admins~الأدمنز
+Any status~أي حالة
+Active~نشط
+Disabled~معطّل
+Student~طالب
+Admin~أدمن
+Filter by role~تصفية حسب الدور
+User~المستخدم
+Role~الدور
+Joined~تاريخ الانضمام
+View profile~عرض الملف
+Change role~تغيير الدور
+Disable account~تعطيل الحساب
+Enable account~تفعيل الحساب
+Delete user~حذف المستخدم
+You~إنت
+You can't act on your own account here~مينفعش تعدل على حسابك من هنا
+Users · Admin~المستخدمين · الأدمن
+Could not load users.~تعذّر تحميل المستخدمين.
+Could not update account status.~تعذّر تحديث حالة الحساب.
+Could not change role.~تعذّر تغيير الدور.
+Could not delete user.~تعذّر حذف المستخدم.
+CSV export coming soon — wire up server endpoint in v2.~تصدير CSV قريبًا.
+Loading directory…~جاري تحميل المستخدمين…
+Export CSV~تصدير CSV
+Search by name or email…~ابحث بالاسم أو الإيميل…
+Filter by account status~تصفية حسب حالة الحساب
+We couldn't load the directory.~تعذّر تحميل المستخدمين.
+No users match these filters~مفيش مستخدمين بالفلاتر دي
+Try clearing the search or switching the role filter.~امسح البحث أو غيّر الدور.
+Roles control which areas of the app this user can access.~الأدوار بتتحكم في الأجزاء المتاحة للمستخدم.
+Save role~حفظ الدور
+Choose new role~اختار الدور الجديد
+Demoting an admin removes their access to the moderation console. The platform refuses to demote the last remaining admin.~إزالة صلاحية الأدمن بتمنعه من لوحة الإدارة، ومينفعش تشيلها من آخر أدمن.
+Delete user?~تحذف المستخدم؟
+Pending Review~في انتظار المراجعة
+Open admin navigation~فتح قائمة الأدمن
+EduoraLearn · Legal~EduoraLearn · قانوني
+Last updated~آخر تحديث
+On this page~في هذه الصفحة
+Questions about this policy?~عندك سؤال؟
+Reach the team at~راسلنا على
+. You can also browse the~، أو زور
+About page~صفحة من نحن
+for context on who maintains the platform.~عشان تعرف مين وراء المنصة.
+Mr. Ahmed Hassan~أ. أحمد حسن
+Ms. Sara Adel~أ. سارة عادل
+Mr. Omar Nabil~أ. عمر نبيل
+Mr. Karim Fares~أ. كريم فارس
+Ms. Mona Samir~أ. منى سمير
+Ms. Lina Haddad~أ. لينا حداد
+Grammar and rhetoric explained with worked examples.~النحو والبلاغة بأمثلة محلولة.
+Build tenses, vocabulary and writing step by step.~الأزمنة والمفردات والكتابة خطوة بخطوة.
+Clear solutions, from functions to derivatives.~حلول واضحة من الدوال لحد المشتقات.
+Understand the laws, then solve problems with them.~افهم القوانين وبعدين حل بيها المسائل.
+From the atom to balancing equations.~من الذرة لحد وزن المعادلات.
+Diagrams and short lessons on life’s building blocks.~رسومات ودروس قصيرة عن وحدات بناء الحياة.

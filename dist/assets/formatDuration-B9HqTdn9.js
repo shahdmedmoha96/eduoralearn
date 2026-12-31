@@ -1,0 +1,1 @@
+const u=r=>{if(r==null||Number.isNaN(Number(r)))return"—";const t=Math.max(0,Math.floor(Number(r)));if(t===0)return"—";const o=Math.floor(t/60),n=t%60;return o===0?`${n}m`:n===0?`${o}h`:`${o}h ${n}m`},a=r=>u(r==null?r:Number(r)/60);export{a as f};

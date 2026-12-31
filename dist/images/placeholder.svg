@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200">
+<defs><pattern id="p" width="120" height="120" patternUnits="userSpaceOnUse" fill="none" stroke="#c5f36a" stroke-opacity=".13" stroke-width="2"><path d="M35 35h50v50H35zM60 25l35 35-35 35-35-35zM0 60h25M95 60h25M60 0v25M60 95v25"/></pattern></defs>
+<rect width="1200" height="1200" fill="#0b5c43"/><rect width="1200" height="1200" fill="url(#p)"/>
+<g fill="none" stroke="#c5f36a" stroke-width="10" stroke-linejoin="round"><path d="M530 535h35l15-28h40l15 28h35v95H530z"/><circle cx="600" cy="582" r="27"/></g>
+<g fill="#fff" font-family="sans-serif" text-anchor="middle"><text x="600" y="705" font-size="40">صورة قيد الإعداد</text><text x="600" y="755" font-size="28" opacity=".75">Photo pending</text></g>
+</svg>

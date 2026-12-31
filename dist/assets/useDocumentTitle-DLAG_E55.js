@@ -1,0 +1,1 @@
+import{r as u}from"./vendor-toast-fwfgDfXz.js";const n="EduoraLearn",f=typeof document>"u"?u.useEffect:u.useLayoutEffect,s=(e,{suffix:t=!0,restoreOnUnmount:o=!1}={})=>{f(()=>{if(typeof document>"u"||!e)return;const c=document.title;return document.title=t?`${e} · ${n}`:e,()=>{o&&(document.title=c)}},[e,t,o])};export{s as u};

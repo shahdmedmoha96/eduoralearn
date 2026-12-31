@@ -1,0 +1,11 @@
+#boot, .loader { position: fixed; inset: 0; z-index: 9999; display: grid; place-content: center; justify-items: center; gap: 12px; background: #f4f8f5; color: #0c231b; font: 800 20px "Bricolage Grotesque", system-ui, sans-serif; transition: opacity .4s, visibility .4s; }
+.dark #boot, .loader { background: #07150f; color: #edf7f1; }
+#boot svg, .loader svg { width: 140px; height: 118px; overflow: visible; }
+.cover { fill: none; stroke: #0f6b4f; stroke-width: 5; stroke-linejoin: round; }
+.dark .cover { stroke: #6fe3ad; }
+.page { fill: #c8f169; transform-origin: 60px 60px; animation: flip .9s ease-in-out infinite; }
+.cap { fill: #ff7a59; animation: hop .9s ease-in-out infinite; }
+@keyframes flip { 0% { transform: scaleX(1); } 100% { transform: scaleX(-1); } }
+@keyframes hop { 50% { transform: translateY(-8px); } }
+#boot.done { opacity: 0; visibility: hidden; }
+@media (prefers-reduced-motion: reduce) { .page, .cap { animation: none; } }
