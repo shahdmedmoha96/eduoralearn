@@ -1,4 +1,6 @@
 // Demo content. Photo slots are described in IMAGE_ASSETS.md. A missing file shows a "photo pending" tile.
+import content from './lessonContent.json';
+
 const person = (id, name, nameAr, role, roleAr, file) => ({
   _id: id, name, nameAr, role, roleAr, avatar: `/images/teachers/${file}.webp`,
 });
@@ -41,7 +43,7 @@ export const courses = rows.map(
     price,
     thumbnail: { url: `/images/courses/${slug}.webp` },
     instructor: instructors[i],
-    totalLessons: lessons.length,
+    totalLessons: lessons.length + 1,
     totalDuration: hours * 3600,
     enrollmentCount: 320 + ((i * 437) % 1900),
     status: 'published',
@@ -49,14 +51,26 @@ export const courses = rows.map(
       _id: `s${i}`,
       title: 'Course content',
       titleAr: 'محتوى الكورس',
-      lessons: lessons.map((t, n) => ({
+      lessons: [...lessons.map((t, n) => ({
         _id: `l${i}-${n}`,
         title: t,
         titleAr: lessonsAr[n],
-        duration: (hours * 3600) / lessons.length,
+        type: 'video',
+        videoUrl: '/videos/demo.mp4',
+        duration: 60,
+        hasQuiz: true,
+        quizId: `q${i}-${n}`,
         order: n,
         isFreePreview: n === 0,
-      })),
+      })), {
+        _id: `l${i}-${lessons.length}`,
+        title: 'Summary and review',
+        titleAr: 'ملخص ومراجعة',
+        type: 'text',
+        content: content[i].summary,
+        duration: 300,
+        order: lessons.length,
+      }],
     }],
   }),
 );

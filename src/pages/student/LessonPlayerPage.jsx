@@ -127,7 +127,7 @@ export default function LessonPlayerPage() {
     progress: null,
     error: null,
   });
-  const [drawerCollapsed, setDrawerCollapsed] = useState(false);
+  const [drawerCollapsed, setDrawerCollapsed] = useState(() => window.innerWidth < 1024);
   const [shortcutsOpen, setShortcutsOpen] = useState(false);
   const [autoAdvanceCountdown, setAutoAdvanceCountdown] = useState(null);
   const [confettiKey, setConfettiKey] = useState(null);
@@ -276,6 +276,7 @@ export default function LessonPlayerPage() {
     (lesson) => {
       if (!lesson || !data.course?.slug) return;
       cancelAutoAdvance();
+      if (window.innerWidth < 1024) setDrawerCollapsed(true);
       navigate(ROUTES.lesson(data.course.slug, lesson._id));
     },
     [cancelAutoAdvance, data.course, navigate],
@@ -601,7 +602,7 @@ function VideoCanvas({
           controls
           width="100%"
           height="100%"
-          poster={course.thumbnail}
+          poster={course.thumbnail?.url}
           playbackRate={defaultSpeed}
           onEnded={onEnded}
           style={{ position: 'absolute', inset: 0 }}

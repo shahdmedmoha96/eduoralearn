@@ -1,6 +1,7 @@
 // Simulated REST API. Remove the import in main.jsx to use the real Laravel API.
 import api from './axios.js';
 import { courses, instructors } from '../data/catalog.js';
+import content from '../data/lessonContent.json';
 
 const KEY_USER = 'svx-demo-user';
 const KEY_ENROLLMENTS = 'svx-demo-enrollments';
@@ -107,7 +108,69 @@ const progressOf = (entry, course) => {
 
 const pack = (items) => ({ items, total: items.length, totalPages: 1, data: { items, total: items.length, totalPages: 1 } });
 
+const KEY_ATTEMPTS = 'svx-demo-attempts';
+
+function quizRoute(path, body) {
+  const match = path.match(/^\/quizzes\/q(\d+)-(\d+)(\/submit|\/best\/mine)?$/);
+  if (!match) return null;
+  const [, c, n, sub] = match;
+  const questions = content[c]?.quizzes[n];
+  if (!questions) return null;
+  const id = `q${c}-${n}`;
+  const attempts = readJSON(KEY_ATTEMPTS, {});
+
+  if (sub === '/best/mine') return { data: attempts[id] ?? null };
+
+  if (sub === '/submit') {
+    const perQuestion = questions.map((q, i) => ({
+      correct: body.answers?.[i] === q.correctIndex,
+      correctIndex: q.correctIndex,
+      explanation: q.explanation,
+    }));
+    const correctCount = perQuestion.filter((p) => p.correct).length;
+    const score = Math.round((correctCount / questions.length) * 100);
+    const previous = attempts[id] ?? { best: 0, attempts: 0 };
+    attempts[id] = { best: Math.max(previous.best, score), attempts: previous.attempts + 1 };
+    writeJSON(KEY_ATTEMPTS, attempts);
+    return { success: true, score, correctCount, totalQuestions: questions.length, passed: score >= 50, perQuestion };
+  }
+
+  return {
+    quiz: {
+      _id: id,
+      lessonId: `l${c}-${n}`,
+      title: `اختبار: ${courses[c].lessonsAr[n]}`,
+      passingScore: 50,
+      timeLimitSeconds: 0,
+      questions: questions.map(({ question, options }, i) => ({ _id: `${id}-${i}`, question, options })),
+    },
+  };
+}
+
 function route(method, path, params, body) {
+  if (path.startsWith('/quizzes/')) return quizRoute(path, body);
+  if (method === 'get' && path === `/users/${getDemoUser()._id}`) return { user: getDemoUser() };
+
+  // Instructor view of a demo quiz (read-only: edits are not saved without a server).
+  const builder = path.match(/^\/lessons\/l(\d+)-(\d+)\/quiz$/);
+  if (builder && method === 'get') {
+    const [, c, n] = builder;
+    const questions = content[c]?.quizzes[n];
+    const lesson = findLesson(`l${c}-${n}`);
+    if (questions && lesson) {
+      return {
+        lesson,
+        quiz: {
+          _id: `q${c}-${n}`,
+          title: `اختبار: ${courses[c].lessonsAr[n]}`,
+          passingScore: 50,
+          timeLimitSeconds: 0,
+          questions,
+        },
+      };
+    }
+  }
+
   // --- Auth / profile ---------------------------------------------------
   if (path === '/auth/login' || path === '/auth/register') {
     const email = body.email ?? 'student@demo.test';
